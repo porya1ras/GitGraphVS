@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <SourceDir>$(MSBuildThisFileDirectory)</SourceDir>
+  </PropertyGroup>
+  <!-- The VSIX tooling is limited to 260-character paths. When the checkout sits in a very deep
+       folder, put bin/obj in a short temp folder instead. -->
+  <PropertyGroup Condition="$(SourceDir.Length) &gt; 110">
+    <BaseIntermediateOutputPath>$([System.IO.Path]::GetTempPath())GitGraphVS\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$([System.IO.Path]::GetTempPath())GitGraphVS\bin\$(MSBuildProjectName)\</BaseOutputPath>
+  </PropertyGroup>
+</Project>

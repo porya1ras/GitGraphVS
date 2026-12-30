@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Core/GitGraph.Core.csproj" />
+    <Project Path="src/UI/GitGraph.UI.csproj" />
+    <Project Path="src/Vsix/GitGraph.Vsix.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GitGraph.Tests.csproj" />
+  </Folder>
+</Solution>

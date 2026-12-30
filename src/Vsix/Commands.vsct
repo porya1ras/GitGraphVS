@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <Extern href="stdidcmd.h" />
+  <Extern href="vsshlids.h" />
+  <Include href="KnownImageIds.vsct" />
+  <Commands package="guidPackage">
+    <Buttons>
+      <Button guid="guidCommands" id="cmdShow" priority="0x0100" type="Button">
+        <Parent guid="guidSHLMainMenu" id="IDG_VS_WNDO_OTRWNDWS1" />
+        <Icon guid="ImageCatalogGuid" id="Branch" />
+        <CommandFlag>IconIsMoniker</CommandFlag>
+        <Strings>
+          <ButtonText>Git Graph</ButtonText>
+          <LocCanonicalName>.View.GitGraph</LocCanonicalName>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+  <CommandPlacements>
+    <!-- Also at the top level of the Extensions menu. -->
+    <CommandPlacement guid="guidCommands" id="cmdShow" priority="0x0100"><Parent guid="guidSHLMainMenu" id="IDG_VS_MM_TOOLSADDINS" /></CommandPlacement>
+  </CommandPlacements>
+  <Symbols>
+    <GuidSymbol name="guidPackage" value="{5a1c7a52-3e0b-4a57-9a55-0f0f1c5b8d21}" />
+    <GuidSymbol name="guidCommands" value="{c3f8a4de-9b1d-4d0f-8c3e-1f7f3c2a9e64}"><IDSymbol name="cmdShow" value="0x0100" /></GuidSymbol>
+  </Symbols>
+</CommandTable>
